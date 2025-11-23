@@ -1,0 +1,26 @@
+{
+  "android-setup": {
+    "description": "Complete Android setup process",
+    "steps": [
+      "npm install @capacitor/core @capacitor/cli @capacitor/android",
+      "npx cap init 'Event Manager' 'com.yourcompany.eventapp'",
+      "npm run build",
+      "npx cap add android",
+      "npx cap sync android",
+      "npx cap open android"
+    ]
+  },
+  "android-build": {
+    "description": "Build and sync for Android",
+    "steps": [
+      "npm run build",
+      "npx cap sync android"
+    ]
+  },
+  "android-run": {
+    "description": "Run on Android device/emulator",
+    "steps": [
+      "npx cap run android"
+    ]
+  }
+}
